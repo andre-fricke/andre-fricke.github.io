@@ -58,7 +58,7 @@ const translations = {
     navRecommendations: "References",
     navContact: "Contact",
     available: "Available now · Remote · Full-time",
-    heroEyebrow: "Freelance Senior DevOps Engineer",
+    heroEyebrow: "Freelance Senior Platform / DevOps Engineer",
     heroTitle: "Cloud platforms<br />that <em>move teams forward.</em>",
     heroIntro: "I build secure, scalable AWS platforms and automate the path from idea to production — hands-on, as code and designed for real-world operations.",
     sendInquiry: "Send project brief",
@@ -71,8 +71,9 @@ const translations = {
     brandNote: "Project references from external engagements. The use of trademarks does not imply a current partnership or endorsement.",
     profileKicker: "Engineering with an operator mindset",
     profileTitle: "Development meets<br /><em>platform engineering.</em>",
-    profileLead: "Since 2012, I have been building software and platform solutions in complex enterprise environments. My focus: systems that do not merely work on architecture diagrams, but deliver reliable value in everyday operations.",
+    profileLead: "Since 2012, I have been building and operating software and platform solutions in complex enterprise environments. Since 2017, my focus has been on platform engineering, DevOps and cloud infrastructure, with reliable production operations in mind.",
     profileText: "I combine software development with platform engineering and DevOps. Infrastructure becomes reproducible code, observability becomes part of the product and security becomes a design decision. I work directly with development teams, stakeholders and operations.",
+    profileAiText: "Codex, Claude and Kiro are integral to my daily engineering workflow: from implementation, refactoring and test automation through infrastructure as code and CI/CD to troubleshooting, scripting and monitoring dashboards.",
     impactYears: "years of experience in enterprise IT and software development",
     impactSavings: "sustainable reduction in cloud spend for an AWS platform",
     impactClients: "major enterprises represented in selected project references",
@@ -80,15 +81,16 @@ const translations = {
     expertiseTitle: "Platforms as products.<br /><em>Automation by default.</em>",
     expertiseSummary: "I take responsibility across the full lifecycle — from account and network design to delivery, runtime, monitoring and developer enablement.",
     servicePlatformTitle: "Cloud & Platform Engineering",
-    servicePlatformText: "AWS landing zones, EKS/ECS platforms, secure identities and scalable runtime foundations for productive teams.",
+    servicePlatformText: "AWS and EKS/ECS platforms with cluster administration, RBAC, autoscaling and high availability, plus secure identities and scalable runtime foundations.",
     serviceIacTitle: "Infrastructure as Code",
-    serviceIacText: "Traceable infrastructure, reusable modules and automated governance instead of manual cloud configuration.",
+    serviceIacText: "Reproducible infrastructure with Terraform and AWS CDK/TypeScript/Node.js, reusable modules and automated unit and integration tests for infrastructure as code.",
     serviceObservabilityTitle: "Delivery & Observability",
     serviceObservabilityText: "Reliable delivery pipelines and actionable telemetry to expose issues earlier and make releases predictable.",
-    serviceEnablementTitle: "Developer Enablement",
-    serviceEnablementText: "Standards, self-service and pragmatic coaching that make teams more autonomous and anchor platforms across the organisation.",
+    serviceEnablementTitle: "AI & Developer Enablement",
+    serviceEnablementText: "Standards, self-service and support for development teams. Codex, Claude and Kiro support implementation, refactoring, CI/CD analysis, troubleshooting and dashboard creation.",
     toolbox: "Technical toolkit",
     toolboxNote: "Proven technology, selected to fit the context.",
+    testAutomation: "Test automation",
     qualificationsTitle: "Solid engineering.<br />Continuously evolving.",
     awsTraining: "AWS training & certificates",
     itilDetail: "IT Service Management",
@@ -98,13 +100,14 @@ const translations = {
     projectsTitle: "Reduce complexity.<br /><em>Leave lasting impact.</em>",
     projectsSummary: "Enterprise engagements spanning software engineering, cloud migration, platform operations and technical leadership.",
     presentProjectDate: "04/2024 — present",
-    dbTitle: "Integration and development of services and connectors on a production AWS platform, including infrastructure automation and observability",
-    dbText: "Modernised Kafka/MSK connectors in Java, integrated partners, established central observability and delivered the AWS account setup including IaC refactoring.",
+    dbRole: "DevOps Engineer / Integration Developer",
+    dbTitle: "Integration and development of services and connectors on a production AWS platform, including infrastructure automation, CI/CD and observability",
+    dbText: "Automated AWS infrastructure with Terraform and CDK, extended GitLab pipelines and IaC tests, and established monitoring with Prometheus, Grafana and CloudWatch. Built a Python/Spark connector for Parquet data from S3 to Kafka/MSK, used Codex, Claude and Kiro for development and troubleshooting, and supported penetration tests.",
     bmwTitle: "Operations and development of the AWS infrastructure for the central selling platform, including CI/CD and monitoring",
-    bmwText: "Built AWS infrastructure with CDK and TypeScript, migrated ECS services between accounts and improved monitoring and Jenkins pipelines.",
-    tuiRole: "DevOps Engineer / Developer · Security Champion · Cost Owner",
+    bmwText: "Built AWS infrastructure with CDK and TypeScript/Node.js, migrated ECS services between accounts and provisioned ElastiCache/Redis. Extended Jenkins pipelines with unit and integration tests, plus monitoring and alerting with Grafana, OpenTelemetry, OpenSearch and Thanos.",
+    tuiRole: "DevOps Engineer / Integration Developer · Security Champion",
     tuiTitle: "Design, implementation and development of the AWS and Kubernetes infrastructure for the central selling platform, including the integration and operation of Java/Spring Boot services",
-    tuiText: "Established productive cloud infrastructure and standards as a foundation for subsequent projects. Operated EKS platforms, enabled teams, supported security reviews and reduced cloud spend by around 25%.",
+    tuiText: "Built the central AWS/Kubernetes platform from the ground up and administered EKS clusters with RBAC, namespaces, autoscaling and backup/restore. Standardised GitOps with Helm, Flux and Kustomize, operated Jenkins and ElastiCache/Redis, supported development teams and penetration tests as Security Champion. Reduced cloud spend by around 25%.",
     costReduction: "cost reduction",
     hdiRole: "Product Owner Automation",
     hdiTitle: "Building a new Automic automation landscape",
@@ -124,6 +127,7 @@ const translations = {
     contactKicker: "Ready for the next engagement",
     contactTitle: "Let’s talk about<br /><em>your platform.</em>",
     contactIntro: "Send me your project brief directly by email — or call me for an initial conversation.",
+    freelanceExperience: "My freelance engagements in large enterprises have made me familiar with procurement and compliance processes. Clear service agreements and an independently organised working relationship are part of my project preparation.",
     emailLabel: "Email",
     phoneLabel: "Phone",
     availabilityStatus: "Available now",
@@ -138,13 +142,13 @@ const translations = {
     formChoose: "Please choose",
     formOther: "Other focus",
     formStart: "Preferred start",
-    formStartPlaceholder: "e.g. September",
+    formStartPlaceholder: "e.g. immediately or by arrangement",
     formMessage: "Project brief *",
     formMessagePlaceholder: "What is the context, objective and operating model?",
     formPrivacy: "I have read the <a href=\"datenschutz.html\">privacy information</a> and would like to send these details by email.",
     openEmail: "Open email with project details",
     formNote: "The form opens your email application with a pre-filled message. This website does not store your input.",
-    footerClaim: "Senior DevOps Engineer & Developer for resilient cloud platforms.",
+    footerClaim: "Senior Platform / DevOps Engineer & Developer for resilient cloud platforms.",
     imprint: "Legal notice",
     privacy: "Privacy",
     backToTop: "Back to top",
@@ -258,12 +262,12 @@ const updateMetadata = () => {
   const ogDescription = document.querySelector('meta[property="og:description"]');
 
   if (state.language === "en") {
-    document.title = "André Fricke · Senior DevOps Engineer & Developer";
-    description?.setAttribute("content", "André Fricke — freelance Senior DevOps Engineer & Developer for AWS, platform engineering, Kubernetes, Terraform, CI/CD and observability.");
+    document.title = "André Fricke · Senior Platform / DevOps Engineer & Developer";
+    description?.setAttribute("content", "André Fricke — freelance Senior Platform / DevOps Engineer & Developer for AWS, Kubernetes, Terraform, CI/CD, observability and AI-assisted engineering.");
     ogDescription?.setAttribute("content", "Enterprise cloud platforms — automated, observable and designed for developers.");
   } else {
-    document.title = "André Fricke · Senior DevOps Engineer & Developer";
-    description?.setAttribute("content", "André Fricke – freiberuflicher Senior DevOps Engineer & Developer für AWS, Platform Engineering, Kubernetes, Terraform, CI/CD und Observability.");
+    document.title = "André Fricke · Senior Platform / DevOps Engineer & Developer";
+    description?.setAttribute("content", "André Fricke – freiberuflicher Senior Platform / DevOps Engineer & Developer für AWS, Kubernetes, Terraform, CI/CD, Observability und AI-gestütztes Engineering.");
     ogDescription?.setAttribute("content", "Enterprise Cloud Platforms – automatisiert, beobachtbar und für Entwickler gemacht.");
   }
 };

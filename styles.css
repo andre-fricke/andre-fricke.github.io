@@ -2135,6 +2135,7 @@ button.document-action {
 
   .hero { padding-inline: 16px; }
   .hero h1 { font-size: clamp(46px, 14.5vw, 66px); }
+  .hero-role { display: block; line-height: 1.45; }
   .hero-intro { font-size: 16px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 13px; }
   .button { width: 100%; }

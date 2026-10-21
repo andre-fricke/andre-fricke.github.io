@@ -1,6 +1,8 @@
 # Freelancer-Profil · André Fricke
 
-Zweisprachige, responsive Referenzwebsite für André Fricke – Senior DevOps Engineer & Developer.
+Zweisprachige, responsive Referenzwebsite für André Fricke – Senior Platform / DevOps Engineer & Developer.
+
+Die Profil- und Projektinhalte sind mit dem Profil V6 abgeglichen. Der Download unter `assets/documents/Andre_Fricke_Profil.pdf` enthält diese Version.
 
 ## Lokal starten
 
