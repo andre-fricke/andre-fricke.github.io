@@ -1,0 +1,14 @@
+# André Fricke, B.Sc. — Senior AWS DevOps & AI Platform Engineer
+
+> Remote first · Hannover region, Germany. Enterprise IT since 2012, AWS and DevOps since 2017, freelance since November 2022.
+
+- [German profile](https://andre-fricke.de/)
+- [English profile and availability](https://andre-fricke.de/en/#kontakt)
+- [AWS platform engineering](https://andre-fricke.de/en/aws-platform/)
+- [Terraform & AWS CDK](https://andre-fricke.de/en/infrastructure-as-code/)
+- [CI/CD, GitOps & observability](https://andre-fricke.de/en/devops/)
+- [AI agents with Amazon Bedrock](https://andre-fricke.de/en/amazon-bedrock/)
+- [Technical skills and self-assessments](https://andre-fricke.de/en/skills/)
+- [Projects](https://andre-fricke.de/en/projects/): DB Regio (Amazon MSK and GitLab AI agents), BMW (CDK and ECS migration), TUI (EKS and approximately 25% lower AWS costs), HDI (automation), Volkswagen Financial Services (monitoring).
+
+Project requests: fricke.andre@gmail.com

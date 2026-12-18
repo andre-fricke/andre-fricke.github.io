@@ -1,0 +1,34 @@
+# Search, previews and user-initiated retrieval.
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Google-InspectionTool
+User-agent: Bingbot
+User-agent: BingPreview
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: DuckDuckBot
+User-agent: Applebot
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /SEO.md
+Disallow: /assets/recommendations/
+
+# Training preferences.
+User-agent: __usage_ai-training
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: ClaudeBot
+Disallow: /
+
+# Other agents require review.
+User-agent: *
+Disallow: /
+
+Sitemap: https://andre-fricke.de/sitemap.xml

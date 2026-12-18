@@ -1,0 +1,4 @@
+__pycache__/
+*.pdf
+!assets/documents/Andre_Fricke_Profil.pdf
+!assets/recommendations/Andre_Fricke_AIFM.pdf

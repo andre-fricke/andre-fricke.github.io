@@ -1,51 +1,33 @@
 # André Fricke · Senior AWS DevOps & AI Platform Engineer
 
-The bilingual website uses profile V11. The download lives at `assets/documents/Andre_Fricke_Profil.pdf`. The CertiProf badge in Qualifications and the fourth reference card open `assets/recommendations/Andre_Fricke_AIFM.pdf`.
+Static GitHub Pages site for [andre-fricke.de](https://andre-fricke.de/). The repository includes the generated HTML so the host needs no build step. There is no package installation, backend, tracking script or form service.
 
-## Lokal starten
+## Local workflow
 
-Die Website hat keine Build-Abhängigkeiten. Im Projektordner einen lokalen Webserver starten:
+Use Python 3.9+ from the repository root. Node.js is optional for checking JavaScript syntax.
 
-```bash
-python3 -m http.server 8080
+```sh
+python3 -B tools/build.py
+python3 -B tools/check.py
+node --check script.js
+git diff --check
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Danach `http://localhost:8080` im Browser öffnen. Alternativ funktioniert die Hauptseite auch direkt über `index.html`; ein lokaler Webserver ist für PDF-Vorschauen zuverlässiger.
+Open [the local site](http://127.0.0.1:8080/). Root-relative paths require HTTP. Review and include both source and output changes when preparing a release. The generator does not delete obsolete pages. Remove obsolete outputs explicitly and plan redirects before changing URLs.
 
-## Vor der Veröffentlichung ergänzen
+## Editing
 
-- Die Profil-Links für LinkedIn, Xing, GULP und freelance.de sind in `script.js` unter `PROFILE_LINKS` zentral gepflegt.
-- Empfehlungsschreiben nach `assets/recommendations/` kopieren und unter `RECOMMENDATIONS` in `script.js` eintragen. Eine genaue Kurzanleitung liegt im PDF-Ordner.
-- Nach Auswahl des Hostings den Anbieter und die tatsächliche Server-Protokollierung in `datenschutz.html` ergänzen.
-- Prüfen, ob Umsatzsteuer-/Wirtschafts-Identifikationsnummer, Registereintrag oder andere besondere Pflichtangaben im Impressum ergänzt werden müssen.
-- Vor Livegang eine individuelle rechtliche Prüfung der Rechtstexte und der Markennutzung vornehmen lassen.
+| Source | Purpose |
+| --- | --- |
+| `CNAME`, `tools/build.py` | Host, public contacts, availability in both languages, verification fields, page templates and metadata |
+| `tools/home.tmpl`, `tools/de.json`, `tools/en.json` | Shared profile layout and existing localisations |
+| `tools/content.py`, `tools/profiles.json` | Services, case studies, skills, public profile links |
+| `tools/impressum.*.tmpl`, `tools/datenschutz.*.tmpl` | Legal content |
+| `styles.css`, `script.js` | Responsive layout, navigation, archive, credential preview, local email composition |
+| `robots.txt` | Explicit crawler policy |
+| `tools/check.py` | Offline tests and approved PDF hashes |
 
-## Kontaktformular
+Edit trusted source files only. Localisation strings support HTML. Never import untrusted input. Keep all source files safe for public access, including tools and documentation. Do not copy private profiles, reference letters, credentials for site management or unlicensed artwork into this repository. A PDF replacement requires review of all pages, metadata and embedded content before updating the checksum in the test. The owner explicitly approved the complete German V11 master profile for public download. Keep it at `assets/documents/Andre_Fricke_Profil.pdf` as the primary action on both homepages and all six detail pages. The generator links the original file without modifying it. See [the logo review](SEO.md#project-logos) before adding any customer artwork.
 
-Die lokale Version erzeugt aus den Formulardaten eine vorausgefüllte E-Mail an `fricke.andre@gmail.com` und öffnet das Mailprogramm des Besuchers. Die Website selbst speichert oder überträgt die Eingaben nicht.
-
-Ein unsichtbarer Direktversand benötigt nach Auswahl des Hostings einen serverseitigen Endpunkt oder einen Formulardienst. Dabei müssen Spam-Schutz und Datenschutzhinweise angepasst werden.
-
-## Kundenlogos
-
-Die Logos liegen lokal unter `assets/logos/` und dienen ausschließlich zur Kennzeichnung der im Profil genannten Projektstationen. Markenrechte verbleiben bei den jeweiligen Inhabern; die Darstellung behauptet keine aktuelle Partnerschaft oder Empfehlung.
-
-Asset-Quellen:
-
-- [Deutsche Bahn – offizielles Markenportal](https://marketingportal.extranet.deutschebahn.com/marketingportal/Marke-und-Design/Basiselemente/Logo)
-- [BMW Group – Logoquelle](https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/logo/svg/Logo_BMW_GROUP.svg)
-- [TUI – Brand Guidelines](https://brand.tui.fr/telechargement.html)
-- [HDI – Wikimedia-Dateibeschreibung](https://commons.wikimedia.org/wiki/File:HDI_Versicherung-logo.svg)
-- [Volkswagen Financial Services – Wikimedia-Dateibeschreibung](https://commons.wikimedia.org/wiki/File:Volkswagen_Financial_Services_logo.svg)
-
-## Projektstruktur
-
-```text
-index.html             Hauptseite und Inhalte
-styles.css             Gestaltung und responsive Layouts
-script.js              Übersetzungen, Formulare und PDF-Konfiguration
-impressum.html         Zweisprachiges Impressum
-datenschutz.html       Zweisprachige Datenschutzhinweise
-legal.js               Sprachumschaltung der Rechtstexte
-assets/                Profilfoto, Logos und Empfehlungsschreiben
-```
+Read [SEO.md](SEO.md) for the audit, performance results, release checks and search engine setup.
