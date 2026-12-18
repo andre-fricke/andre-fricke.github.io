@@ -81,7 +81,7 @@ const translations = {
     profileLead: "I started in software development in 2012 and have specialised in AWS and DevOps since 2017. I work across application code, cloud architecture and production operations.",
     profileText: "I work with developers and operations teams to migrate services, automate deployments and diagnose incidents. When a release fails, I can trace the problem from the pipeline through the infrastructure to the application code.",
     profileAiText: "At DB Regio, I used Python and Amazon Bedrock to analyse failed GitLab jobs. The agent proposes a change in a merge request and sends the team a link for review. I also built a separate agent for code analysis.",
-    impactYears: "years of experience in enterprise IT and software development",
+    impactYears: "years of experience in enterprise IT",
     impactSavings: "lower AWS costs on TUI’s central EKS platform",
     impactClients: "major enterprises represented in selected project references",
     expertiseKicker: "Engineering services",
@@ -497,8 +497,15 @@ const initialiseLanguageButtons = () => {
 };
 
 const initialiseUtilities = () => {
+  const today = new Date();
+  const start = document.querySelector("[data-enterprise-start]").dateTime;
+  const [startYear, startMonth] = start.split("-").map(Number);
+  const years = today.getFullYear() - startYear - (today.getMonth() + 1 < startMonth ? 1 : 0);
+  document.querySelectorAll("[data-enterprise-years]").forEach((element) => {
+    element.textContent = years;
+  });
   document.querySelectorAll("[data-current-year]").forEach((element) => {
-    element.textContent = new Date().getFullYear();
+    element.textContent = today.getFullYear();
   });
   document.querySelector("[data-back-to-top]")?.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
