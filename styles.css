@@ -328,11 +328,33 @@ p {
   z-index: 2;
 }
 
+.hero-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  margin-bottom: 40px;
+}
+
+.marketplace-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.marketplace-link:hover,
+.marketplace-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .availability-pill {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 40px;
   padding: 9px 13px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -1720,6 +1742,7 @@ button.document-action {
 
 .social-links {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 22px;
 }

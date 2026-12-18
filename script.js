@@ -6,6 +6,7 @@ const PROFILE_LINKS = {
   linkedin: "https://www.linkedin.com/in/andr%C3%A9-fricke-71642342b/",
   xing: "https://www.xing.com/profile/Andre_Fricke5",
   gulp: "https://www.gulp.de/gulp2/g/spezialisten/profil/9haudsl9nc",
+  freelancermap: "https://www.freelancermap.de/profil/andre-fricke",
   freelance: "https://www.freelance.de/freelancer/272626-Senior-DevOps-Engineer-Developer",
 };
 
@@ -67,6 +68,7 @@ const translations = {
     navProjects: "Projects",
     navRecommendations: "References",
     navContact: "Contact",
+    contactVia: "Contact via",
     available: "Available now · Remote · Full-time",
     heroIntro: "I have delivered complex enterprise IT projects since 2012, working with Deutsche Bahn, BMW, TUI, Volkswagen and HDI. With around five years of software development experience and a focus on AWS, DevOps and platform engineering since 2017, I combine software engineering with cloud architecture and infrastructure automation.",
     sendInquiry: "Send project brief",
