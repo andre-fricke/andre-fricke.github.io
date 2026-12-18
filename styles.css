@@ -387,7 +387,7 @@ p {
 
 .hero h1 {
   max-width: 760px;
-  font-size: clamp(58px, 6.2vw, 100px);
+  font-size: clamp(52px, 4.9vw, 66px);
 }
 
 h1 em,
@@ -397,21 +397,12 @@ h2 em {
 }
 
 .hero-role {
-  display: flex;
-  align-items: center;
-  gap: 11px;
+  text-wrap: balance;
   margin-bottom: 22px;
   color: var(--ink-soft);
   font-size: clamp(17px, 1.6vw, 22px);
   font-weight: 750;
   letter-spacing: -0.025em;
-}
-
-.hero-role span {
-  color: var(--coral);
-  font-family: Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
 }
 
 .hero-intro {
@@ -1031,6 +1022,33 @@ h2 em {
   line-height: 1.1;
 }
 
+.ai-credential {
+  display: flex;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  align-items: center;
+  gap: 16px;
+  margin-top: 30px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--white);
+}
+
+.ai-credential img {
+  width: clamp(84px, 9vw, 124px);
+  height: auto;
+}
+
+.ai-credential small {
+  color: var(--coral);
+}
+
+.ai-credential:hover small {
+  text-decoration: underline;
+}
+
 .credential-list {
   border-top: 1px solid var(--line-light);
 }
@@ -1279,11 +1297,13 @@ h2 em {
 
 .document-stage {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px;
 }
 
 .document-card {
+  display: flex;
+  flex-direction: column;
   position: relative;
   min-height: 410px;
   padding: 22px;
@@ -1299,6 +1319,7 @@ h2 em {
 }
 
 .document-sheet {
+  flex: 1;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1986,7 +2007,7 @@ button.document-action {
     padding-inline: 28px;
   }
 
-  .hero h1 { font-size: clamp(52px, 6.7vw, 76px); }
+  .hero h1 { font-size: clamp(44px, 5.2vw, 57px); }
   .hero-visual { width: min(100%, 410px); }
   .portrait-tag-top { left: -3%; }
 
@@ -2080,7 +2101,7 @@ button.document-action {
   }
 
   .hero-content { max-width: 650px; }
-  .hero h1 { font-size: clamp(52px, 13vw, 80px); }
+  .hero h1 { font-size: clamp(52px, 10vw, 66px); }
   .hero-visual { justify-self: center; width: min(86vw, 490px); }
   .hero-orbit-one { top: auto; bottom: 40px; }
   .hero-orbit-two { top: auto; bottom: 110px; }
@@ -2113,8 +2134,7 @@ button.document-action {
   .project-arrow { display: none; }
   .project-result { grid-column: 2; justify-self: start; text-align: left; }
 
-  .document-stage { grid-template-columns: 1fr 1fr; }
-  .document-card:last-child { grid-column: 1 / -1; width: calc(50% - 13px); }
+  .document-sheet { padding: 22px 18px; }
 
   .contact-layout { grid-template-columns: 1fr; }
   .contact-intro { max-width: 650px; }
@@ -2134,8 +2154,8 @@ button.document-action {
   .section { padding: 84px 0; }
 
   .hero { padding-inline: 16px; }
-  .hero h1 { font-size: clamp(46px, 14.5vw, 66px); }
-  .hero-role { display: block; line-height: 1.45; }
+  .hero h1 { font-size: clamp(42px, 12.5vw, 60px); }
+  .hero-role { line-height: 1.45; }
   .hero-intro { font-size: 16px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 13px; }
   .button { width: 100%; }
@@ -2161,7 +2181,6 @@ button.document-action {
   .project-result { grid-column: 1; }
 
   .document-stage { grid-template-columns: 1fr; }
-  .document-card:last-child { grid-column: auto; width: 100%; }
   .document-card { min-height: 390px; }
 
   .contact-form { padding: 26px 20px; }

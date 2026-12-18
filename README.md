@@ -1,8 +1,6 @@
-# Freelancer-Profil · André Fricke
+# André Fricke · Senior AWS DevOps & AI Platform Engineer
 
-Zweisprachige, responsive Referenzwebsite für André Fricke – Senior Platform / DevOps Engineer & Developer.
-
-Die Profil- und Projektinhalte sind mit dem Profil V6 abgeglichen. Der Download unter `assets/documents/Andre_Fricke_Profil.pdf` enthält diese Version.
+The bilingual website uses profile V11. The download lives at `assets/documents/Andre_Fricke_Profil.pdf`. The CertiProf badge in Qualifications and the fourth reference card open `assets/recommendations/Andre_Fricke_AIFM.pdf`.
 
 ## Lokal starten
 

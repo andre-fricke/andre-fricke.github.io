@@ -46,6 +46,16 @@ const RECOMMENDATIONS = [
       en: "Letter of recommendation from my engagement with DB Regio (document in German).",
     },
   },
+  {
+    number: "04",
+    file: "assets/recommendations/Andre_Fricke_AIFM.pdf",
+    source: { de: "CertiProf", en: "CertiProf" },
+    title: { de: "AI Foundation Microcredential (AIFM™)", en: "AI Foundation Microcredential (AIFM™)" },
+    description: {
+      de: "18.12.2026 – 18.12.2027 · ID 900005414",
+      en: "18 Dec 2026 – 18 Dec 2027 · ID 900005414",
+    },
+  },
 ];
 
 const translations = {
@@ -58,12 +68,10 @@ const translations = {
     navRecommendations: "References",
     navContact: "Contact",
     available: "Available now · Remote · Full-time",
-    heroEyebrow: "Freelance Senior Platform / DevOps Engineer",
-    heroTitle: "Cloud platforms<br />that <em>move teams forward.</em>",
-    heroIntro: "I build secure, scalable AWS platforms and automate the path from idea to production — hands-on, as code and designed for real-world operations.",
+    heroIntro: "I build and run AWS platforms. At TUI, I cut AWS costs by about 25%. At DB Regio, I built an AI agent that turns failed GitLab pipelines into merge requests with proposed fixes.",
     sendInquiry: "Send project brief",
     viewProjects: "View projects",
-    downloadProfile: "Download profile",
+    downloadProfile: "Download profile (DE)",
     yearsEnterprise: "years enterprise",
     basedIn: "Hanover · Germany",
     selectedClients: "Selected enterprise projects",
@@ -71,43 +79,40 @@ const translations = {
     brandNote: "Project references from external engagements. The use of trademarks does not imply a current partnership or endorsement.",
     profileKicker: "Engineering with an operator mindset",
     profileTitle: "Development meets<br /><em>platform engineering.</em>",
-    profileLead: "Since 2012, I have been building and operating software and platform solutions in complex enterprise environments. Since 2017, my focus has been on platform engineering, DevOps and cloud infrastructure, with reliable production operations in mind.",
-    profileText: "I combine software development with platform engineering and DevOps. Infrastructure becomes reproducible code, observability becomes part of the product and security becomes a design decision. I work directly with development teams, stakeholders and operations.",
-    profileAiText: "Codex, Claude and Kiro are integral to my daily engineering workflow: from implementation, refactoring and test automation through infrastructure as code and CI/CD to troubleshooting, scripting and monitoring dashboards.",
+    profileLead: "I started in software development in 2012 and have specialised in AWS and DevOps since 2017. I work across application code, cloud architecture and production operations.",
+    profileText: "I work with developers and operations teams to migrate services, automate deployments and diagnose incidents. When a release fails, I can trace the problem from the pipeline through the infrastructure to the application code.",
+    profileAiText: "At DB Regio, I used Python and Amazon Bedrock to analyse failed GitLab jobs. The agent proposes a change in a merge request and sends the team a link for review. I also built a separate agent for code analysis.",
     impactYears: "years of experience in enterprise IT and software development",
-    impactSavings: "sustainable reduction in cloud spend for an AWS platform",
+    impactSavings: "lower AWS costs on TUI’s central EKS platform",
     impactClients: "major enterprises represented in selected project references",
-    expertiseKicker: "From foundation to feedback loop",
-    expertiseTitle: "Platforms as products.<br /><em>Automation by default.</em>",
-    expertiseSummary: "I take responsibility across the full lifecycle — from account and network design to delivery, runtime, monitoring and developer enablement.",
+    expertiseKicker: "Engineering services",
+    expertiseTitle: "AWS infrastructure<br /><em>and AI for delivery teams.</em>",
+    expertiseSummary: "I help teams move services to AWS, standardise releases and use AI to investigate build failures.",
     servicePlatformTitle: "Cloud & Platform Engineering",
-    servicePlatformText: "AWS and EKS/ECS platforms with cluster administration, RBAC, autoscaling and high availability, plus secure identities and scalable runtime foundations.",
+    servicePlatformText: "I design AWS architectures, migrate services to EKS or ECS Fargate and manage upgrades, access controls, scaling and operating costs.",
     serviceIacTitle: "Infrastructure as Code",
-    serviceIacText: "Reproducible infrastructure with Terraform and AWS CDK/TypeScript/Node.js, reusable modules and automated unit and integration tests for infrastructure as code.",
+    serviceIacText: "I build reusable Terraform modules and AWS CDK stacks in TypeScript. Automated tests check infrastructure changes before deployment.",
     serviceObservabilityTitle: "Delivery & Observability",
-    serviceObservabilityText: "Reliable delivery pipelines and actionable telemetry to expose issues earlier and make releases predictable.",
-    serviceEnablementTitle: "AI & Developer Enablement",
-    serviceEnablementText: "Standards, self-service and support for development teams. Codex, Claude and Kiro support implementation, refactoring, CI/CD analysis, troubleshooting and dashboard creation.",
+    serviceObservabilityText: "I set up CI/CD and GitOps workflows with GitLab, Jenkins, Helm and Flux. Prometheus, Grafana and CloudWatch help teams trace production failures.",
+    serviceEnablementText: "I build Python agents with Amazon Bedrock to analyse code and failed pipelines, propose fixes and notify reviewers in their existing GitLab workflow.",
     toolbox: "Technical toolkit",
     toolboxNote: "Proven technology, selected to fit the context.",
     testAutomation: "Test automation",
-    qualificationsTitle: "Solid engineering.<br />Continuously evolving.",
+    qualificationsTitle: "Training &amp; credentials",
     awsTraining: "AWS training & certificates",
     itilDetail: "IT Service Management",
     languagesTitle: "German & English",
     languagesDetail: "German native · English professional proficiency",
     projectsKicker: "Selected project experience",
-    projectsTitle: "Reduce complexity.<br /><em>Leave lasting impact.</em>",
-    projectsSummary: "Enterprise engagements spanning software engineering, cloud migration, platform operations and technical leadership.",
-    presentProjectDate: "04/2024 — present",
+    projectsTitle: "AWS and AI<br /><em>in production.</em>",
+    projectsSummary: "Three projects spanning AI-assisted troubleshooting at DB Regio, service migration at BMW and platform ownership at TUI.",
     dbRole: "DevOps Engineer / Integration Developer",
-    dbTitle: "Integration and development of services and connectors on a production AWS platform, including infrastructure automation, CI/CD and observability",
-    dbText: "Automated AWS infrastructure with Terraform and CDK, extended GitLab pipelines and IaC tests, and established monitoring with Prometheus, Grafana and CloudWatch. Built a Python/Spark connector for Parquet data from S3 to Kafka/MSK, used Codex, Claude and Kiro for development and troubleshooting, and supported penetration tests.",
-    bmwTitle: "Operations and development of the AWS infrastructure for the central selling platform, including CI/CD and monitoring",
+    dbTitle: "From a failed GitLab pipeline to a proposed fix",
+    dbText: "I built a Python agent that uses Amazon Bedrock to analyse pipeline failures, open a merge request with a proposed fix and notify the team. I also automated AWS deployments with Terraform and CDK and built a Spark connector to stream data from S3 to Kafka.",
+    bmwTitle: "Moving ECS services between AWS accounts",
     bmwText: "Built AWS infrastructure with CDK and TypeScript/Node.js, migrated ECS services between accounts and provisioned ElastiCache/Redis. Extended Jenkins pipelines with unit and integration tests, plus monitoring and alerting with Grafana, OpenTelemetry, OpenSearch and Thanos.",
-    tuiRole: "DevOps Engineer / Integration Developer · Security Champion",
-    tuiTitle: "Design, implementation and development of the AWS and Kubernetes infrastructure for the central selling platform, including the integration and operation of Java/Spring Boot services",
-    tuiText: "Built the central AWS/Kubernetes platform from the ground up and administered EKS clusters with RBAC, namespaces, autoscaling and backup/restore. Standardised GitOps with Helm, Flux and Kustomize, operated Jenkins and ElastiCache/Redis, supported development teams and penetration tests as Security Champion. Reduced cloud spend by around 25%.",
+    tuiTitle: "Building TUI’s sales platform and cutting AWS costs by 25%",
+    tuiText: "I led the architecture and budget for TUI’s central AWS platform. I built the EKS environment, migrated services and standardised deployments with Helm and Flux. By reviewing resource use and adjusting capacity, I reduced AWS costs by about 25%.",
     costReduction: "cost reduction",
     hdiRole: "Product Owner Automation",
     hdiTitle: "Building a new Automic automation landscape",
@@ -121,12 +126,12 @@ const translations = {
     showArchive: "Show earlier projects",
     hideArchive: "Hide earlier projects",
     recommendationsKicker: "Recommendations & credentials",
-    recommendationsTitle: "Experience matters.<br /><em>Trust matters more.</em>",
-    recommendationsSummary: "Clients can find letters of recommendation, employment references and project credentials here as PDFs.",
+    recommendationsTitle: "References<br /><em>and certification.</em>",
+    recommendationsSummary: "Read references from TUI, BMW and DB Regio or view my CertiProf AI Foundation Microcredential.",
     recommendationHint: "<strong>Available directly:</strong> Credentials can be viewed as PDFs on this page and opened separately if needed.",
     contactKicker: "Ready for the next engagement",
-    contactTitle: "Let’s talk about<br /><em>your platform.</em>",
-    contactIntro: "Send me your project brief directly by email — or call me for an initial conversation.",
+    contactTitle: "What does your<br /><em>team need?</em>",
+    contactIntro: "Send me your project goal, current stack and preferred start date. You can also call me directly.",
     freelanceExperience: "My freelance engagements in large enterprises have made me familiar with procurement and compliance processes. Clear service agreements and an independently organised working relationship are part of my project preparation.",
     emailLabel: "Email",
     phoneLabel: "Phone",
@@ -148,7 +153,6 @@ const translations = {
     formPrivacy: "I have read the <a href=\"datenschutz.html\">privacy information</a> and would like to send these details by email.",
     openEmail: "Open email with project details",
     formNote: "The form opens your email application with a pre-filled message. This website does not store your input.",
-    footerClaim: "Senior Platform / DevOps Engineer & Developer for resilient cloud platforms.",
     imprint: "Legal notice",
     privacy: "Privacy",
     backToTop: "Back to top",
@@ -257,18 +261,13 @@ const updateArchiveButton = () => {
   button.setAttribute("aria-expanded", String(isOpen));
 };
 
+const originalDescription = document.querySelector('meta[name="description"]')?.content;
 const updateMetadata = () => {
   const description = document.querySelector('meta[name="description"]');
-  const ogDescription = document.querySelector('meta[property="og:description"]');
-
-  if (state.language === "en") {
-    document.title = "André Fricke · Senior Platform / DevOps Engineer & Developer";
-    description?.setAttribute("content", "André Fricke — freelance Senior Platform / DevOps Engineer & Developer for AWS, Kubernetes, Terraform, CI/CD, observability and AI-assisted engineering.");
-    ogDescription?.setAttribute("content", "Enterprise cloud platforms — automated, observable and designed for developers.");
-  } else {
-    document.title = "André Fricke · Senior Platform / DevOps Engineer & Developer";
-    description?.setAttribute("content", "André Fricke – freiberuflicher Senior Platform / DevOps Engineer & Developer für AWS, Kubernetes, Terraform, CI/CD, Observability und AI-gestütztes Engineering.");
-    ogDescription?.setAttribute("content", "Enterprise Cloud Platforms – automatisiert, beobachtbar und für Entwickler gemacht.");
+  if (description) {
+    description.content = state.language === "en"
+      ? "André Fricke, freelance Senior AWS DevOps & AI Platform Engineer. AWS migrations, Kubernetes, Terraform and AI agents for GitLab CI/CD using Amazon Bedrock."
+      : originalDescription;
   }
 };
 
@@ -403,7 +402,7 @@ const initialisePdfDialog = () => {
   const download = dialog?.querySelector("[data-pdf-download]");
   if (!dialog || !frame || !title || !download) return;
 
-  document.querySelector("[data-recommendations]")?.addEventListener("click", (event) => {
+  document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-pdf-open]");
     if (!button) return;
     const file = button.dataset.pdfOpen;
