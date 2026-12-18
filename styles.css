@@ -550,7 +550,7 @@ h2 em {
 .portrait-badge {
   position: absolute;
   bottom: 5%;
-  left: 4%;
+  right: 4%;
   width: 23%;
   padding: 0;
   border: 0;
@@ -600,17 +600,6 @@ h2 em {
 .portrait-tag-top {
   top: 12%;
   left: -7%;
-}
-
-.portrait-tag-bottom {
-  right: -2%;
-  bottom: 12%;
-}
-
-.portrait-tag .mini-icon {
-  color: var(--coral);
-  font-size: 34px;
-  line-height: 1;
 }
 
 .scroll-cue {
@@ -2185,7 +2174,6 @@ button.document-action {
   .portrait-picture { border-width: 8px; }
   .portrait-tag { min-width: 128px; padding: 9px 11px; }
   .portrait-tag-top { top: 4%; left: -1%; }
-  .portrait-tag-bottom { right: -1%; bottom: 7%; }
 
   .section-index { margin-bottom: 34px; }
   .section-heading h2,

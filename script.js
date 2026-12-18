@@ -73,7 +73,6 @@ const translations = {
     viewProjects: "View projects",
     downloadProfile: "Download profile (DE)",
     yearsEnterprise: "years enterprise",
-    basedIn: "Hanover · Germany",
     selectedClients: "Selected enterprise projects",
     clientIntro: "Experience in complex, regulated and business-critical environments.",
     brandNote: "Project references from external engagements. The use of trademarks does not imply a current partnership or endorsement.",
