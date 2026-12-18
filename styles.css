@@ -547,6 +547,28 @@ h2 em {
   filter: saturate(0.9) contrast(1.02);
 }
 
+.portrait-badge {
+  position: absolute;
+  bottom: 5%;
+  left: 4%;
+  width: 23%;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  filter: drop-shadow(0 5px 9px rgba(7, 21, 20, 0.16));
+}
+
+.portrait-badge:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .portrait-badge { transition: transform 180ms ease; }
+  .portrait-badge:hover { transform: scale(1.06); }
+}
+
 .portrait-tag {
   position: absolute;
   display: flex;
